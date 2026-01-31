@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Nitesh 🎉</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+  background: linear-gradient(120deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #1a002b, #000);
+}
+.hero h1 {
+  font-size: 60px;
+  text-shadow: 0 0 20px #ff00ff, 0 0 40px #00ffff;
+}
+.btn {
+  padding: 12px 25px;
+  background: #ff4081;
+  border-radius: 30px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* MESSAGE */
+.message {
+  padding: 60px 20px;
+  background: #fff2;
+  font-size: 22px;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+.gallery img {
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* 🎂 NEW REALISTIC CAKE */
+.cake {
+  margin: 60px auto;
+  width: 180px;
+  height: 140px;
+  position: relative;
+}
+.layer {
+  position: absolute;
+  width: 180px;
+  height: 60px;
+  border-radius: 12px;
+  left: 0;
+}
+.layer-bottom {
+  bottom: 0;
+  background: #ff9aa2;
+  box-shadow: 0 8px 0 #c7797d;
+}
+.layer-top {
+  bottom: 60px;
+  background: #ffc3a0;
+  box-shadow: 0 8px 0 #d9a066;
+}
+.drip {
+  position: absolute;
+  width: 180px;
+  height: 20px;
+  background: white;
+  bottom: 115px;
+  border-radius: 12px;
+}
+.name {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  bottom: 30px;
+  font-weight: bold;
+  color: #d10068;
+}
+
+/* Candle */
+.candle {
+  position: absolute;
+  width: 10px;
+  height: 35px;
+  background: linear-gradient(#ff0, #ffa500);
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+}
+.flame {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: radial-gradient(circle, yellow, orange, red);
+  border-radius: 50%;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: flicker .25s infinite alternate;
+}
+@keyframes flicker {
+  from { transform: translateX(-50%) scale(1); }
+  to { transform: translateX(-50%) scale(1.3); }
+}
+
+footer {
+  padding: 20px;
+  background: #000;
+}
+</style>
+</head>
+
+<body onclick="document.getElementById('song').play()">
+
+<section class="hero">
+  <h1>🎉 Happy Birthday Nitesh 🎉</h1>
+  <div class="btn" onclick="document.querySelector('.message').scrollIntoView()">See Surprise 🎁</div>
+</section>
+
+<section class="message">
+  <h2>Dear Nitesh 💖</h2>
+  <p>May your life be filled with success, happiness and lots of fun!  
+  You deserve the best today and always 🎂✨</p>
+</section>
+
+<section class="gallery">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+</section>
+
+<!-- 🎂 CAKE -->
+<div class="cake">
+  <div class="layer layer-bottom"></div>
+  <div class="layer layer-top"></div>
+  <div class="drip"></div>
+  <div class="name">Nitesh</div>
+  <div class="candle"></div>
+  <div class="flame"></div>
+</div>
+
+<footer>
+  Made with ❤️ for Nitesh
+</footer>
+
+<audio id="song" loop>
+<source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
